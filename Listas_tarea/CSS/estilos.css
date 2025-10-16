@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #d0e6f6;
+}
+
+h1 {
+  color: blue;
+}
+
+input[type="text"], #btnAgregar {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #999;
+  background-color: #d3d3d3;
+  color: black;
+  margin: 5px;
+}
+
+#btnAgregar {
+  background-color: #e6e6e6;
+  color: black;
+  border: 1px solid #999;
+  padding: 6px;
+  font-size: 14px;
+}
+
+#btnAgregar:hover {
+  background-color: #e6e6e6; 
+  border: 1px solid #999;    
+  padding: 6px;              
+  font-size: 14px;           
+}
+
+
+
+
+
